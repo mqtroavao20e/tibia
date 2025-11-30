@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Tibia — Fan Page</title>
+
+<style>
+  :root{
+    --bg1:#1a0f0a;
+    --bg2:#2c1b12;
+    --card:#3b2519;
+    --gold:#e2c077;
+    --gold2:#f1d89c;
+    --text:#f7f1e8;
+    --muted:#c9b69d;
+    font-family: "Trebuchet MS", serif;
+  }
+
+  body{
+    margin:0;
+    background:linear-gradient(180deg,var(--bg1),var(--bg2));
+    color:var(--text);
+  }
+
+  header{
+    padding:25px 20px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.07),rgba(0,0,0,0.2));
+    border-bottom:2px solid rgba(255,255,255,0.1);
+    text-align:center;
+  }
+
+  h1{
+    font-size:32px;
+    color:var(--gold);
+    text-shadow:0 0 8px #000, 0 0 5px #000;
+    margin:0;
+  }
+
+  nav{
+    margin-top:12px;
+  }
+
+  nav a{
+    text-decoration:none;
+    color:var(--gold2);
+    margin:0 14px;
+    font-weight:bold;
+    text-shadow:0 0 6px #000;
+    transition:.2s;
+  }
+
+  nav a:hover{
+    color:white;
+  }
+
+  .section{
+    padding:35px 20px;
+    max-width:900px;
+    margin:auto;
+  }
+
+  .card{
+    background:var(--card);
+    border:2px solid rgba(255,255,255,0.1);
+    border-radius:10px;
+    padding:22px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom:20px;
+  }
+
+  h2{
+    color:var(--gold);
+    text-shadow:0 0 6px #000;
+    margin-top:0;
+  }
+
+  .flex{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+  }
+
+  .monster-card{
+    flex:1;
+    min-width:250px;
+    background:#2a1a11;
+    border:2px solid rgba(255,255,255,0.08);
+    border-radius:8px;
+    padding:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.5);
+  }
+
+  footer{
+    text-align:center;
+    padding:20px;
+    margin-top:10px;
+    font-size:13px;
+    color:var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Tibia — Fan Page</h1>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#vocacoes">Vocações</a>
+    <a href="#monstros">Monstros</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="section" id="sobre">
+  <div class="card">
+    <h2>Sobre o Tibia</h2>
+    <p>
+      Tibia é um dos MMORPGs mais antigos e clássicos do mundo. Conhecido por seu estilo 
+      nostálgico, dificuldade elevada e comunidade apaixonada, o jogo mantém jogadores por anos. 
+      Enfrente criaturas, evolua sua vocação, junte loot e explore um vasto universo medieval.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="vocacoes">
+  <div class="card">
+    <h2>Vocações</h2>
+    <div class="flex">
+      <div class="monster-card">
+        <h3>⚔️ Knight</h3>
+        <p>Tanker corpo-a-corpo, forte, resistente e ótimo para encarar monstros de perto.</p>
+      </div>
+
+      <div class="monster-card">
+        <h3>🏹 Paladin</h3>
+        <p>Especialista em distância. Alta precisão, dano e mobilidade.</p>
+      </div>
+
+      <div class="monster-card">
+        <h3>🔥 Sorcerer</h3>
+        <p>Mago focado em dano explosivo. Forte em hunts solo e em grandes combates.</p>
+      </div>
+
+      <div class="monster-card">
+        <h3>❄️ Druid</h3>
+        <p>Mago versátil. Healer, suporte e controlador com magias únicas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="monstros">
+  <h2>Monstros Famosos</h2>
+
+  <div class="flex">
+    <div class="monster-card">
+      <h3>🧟 Ghoul</h3>
+      <p>Comum em cidades abandonadas. Perigoso para iniciantes.</p>
+    </div>
+
+    <div class="monster-card">
+      <h3>🐉 Dragon</h3>
+      <p>Clássico e mortal. Solta fogo e guarda tesouros valiosos.</p>
+    </div>
+
+    <div class="monster-card">
+      <h3>💀 Demon</h3>
+      <p>Um dos mais icônicos. Forte, rápido e conhecido pelo loot caro.</p>
+    </div>
+
+    <div class="monster-card">
+      <h3>👹 Behemoth</h3>
+      <p>Grande, brutal e resistente. Requer boas skills para enfrentar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contato">
+  <div class="card">
+    <h2>Contato</h2>
+    <p>Mande sua mensagem ou sugestão:</p>
+
+    <label>E-mail</label><br>
+    <input style="width:100%;padding:10px;margin:5px 0;border-radius:8px;border:none;background:#4a2f1f;color:white;" placeholder="email@exemplo.com">
+
+    <br><br>
+
+    <label>Mensagem</label><br>
+    <textarea style="width:100%;padding:10px;margin-top:5px;border-radius:8px;border:none;background:#4a2f1f;color:white;height:120px;" placeholder="Digite aqui"></textarea>
+
+    <button style="margin-top:15px;padding:10px 20px;border-radius:8px;border:none;background:linear-gradient(135deg,#d3b06a,#f0d79d);color:#2a1a11;font-weight:bold;cursor:pointer;">
+      Enviar
+    </button>
+  </div>
+</section>
+
+<footer>
+  Tibia Fan Page — Conteúdo fictício inspirado no jogo
+</footer>
+
+</body>
+</html>
